@@ -1,0 +1,143 @@
+{
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "skills": "Skills",
+        "projects": "Projects",
+        "experience": "Experience",
+        "services": "Services",
+        "contact": "Contact"
+    },
+    "hero": {
+        "greeting": "Hi, I'm",
+        "name": "Ahmed Lotfi",
+        "role": "Frontend Developer",
+        "headline": "Building Scalable ERP Systems & Modern Web Applications",
+        "description": "I craft high-performance, enterprise-grade frontend solutions with a focus on scalable architecture, multi-language support, and exceptional user experiences.",
+        "cta_projects": "View Projects",
+        "cta_contact": "Contact Me"
+    },
+    "about": {
+        "title": "About Me",
+        "subtitle": "Get to know me better",
+        "summary": "I'm a Frontend Developer based in Egypt, specializing in building scalable ERP systems and modern web applications. With deep expertise in Next.js, React, and TypeScript, I deliver enterprise-grade solutions that handle complex business logic with clean, maintainable code.",
+        "mindset_title": "My Mindset",
+        "mindset": "I believe great software is born from the intersection of clean architecture and thoughtful user experience. Every component I build is designed to scale, every interface crafted to empower users, and every codebase structured for long-term maintainability.",
+        "approach_title": "My Approach",
+        "approach": "I follow a systematic approach to building scalable systems: modular architecture, type-safe development, comprehensive state management, and meticulous attention to performance. I specialize in multi-language (RTL/LTR) systems, role-based access control, and complex dashboard interfaces that make enterprise workflows intuitive."
+    },
+    "skills": {
+        "title": "Skills & Expertise",
+        "subtitle": "Technologies I work with",
+        "frontend": "Frontend",
+        "stateManagement": "State Management",
+        "styling": "Styling",
+        "architecture": "Architecture",
+        "tools": "Tools"
+    },
+    "projects": {
+        "title": "Featured Projects",
+        "subtitle": "Some of my recent work",
+        "challenges": "Challenges Solved",
+        "liveDemo": "Live Demo",
+        "sourceCode": "Source Code",
+        "techStack": "Tech Stack",
+        "items": {
+            "erp": {
+                "title": "ERP Dashboard System",
+                "description": "A comprehensive enterprise resource planning dashboard built for managing business operations including inventory, HR, finance, and reporting modules with real-time data visualization.",
+                "challenges": "Complex state management across 20+ modules, real-time data synchronization, role-based access for 5 user levels, and optimized rendering for large datasets with virtual scrolling."
+            },
+            "admin": {
+                "title": "Admin Panel Platform",
+                "description": "A full-featured admin panel with advanced data tables, user management, analytics dashboards, and configurable widgets. Built with a modular architecture supporting plugin-based extensions.",
+                "challenges": "Dynamic form generation from API schemas, complex filtering and sorting across relational data, drag-and-drop layout builder, and maintaining 60fps performance with large data grids."
+            },
+            "multilang": {
+                "title": "Multi-Language Website",
+                "description": "A production-ready bilingual (Arabic/English) corporate platform with full RTL support, locale-aware routing, and dynamic content management system for seamless multi-language content delivery.",
+                "challenges": "Bidirectional text rendering, RTL-first responsive layouts, locale-aware date/number formatting, SEO optimization for multiple languages, and dynamic font loading for Arabic typography."
+            }
+        }
+    },
+    "experience": {
+        "title": "Experience & Journey",
+        "subtitle": "My career path",
+        "items": {
+            "role1": {
+                "period": "2023 - Present",
+                "role": "Senior Frontend Developer",
+                "company": "ERP Solutions Company",
+                "description": "Leading frontend architecture for enterprise ERP systems. Building scalable dashboard interfaces, implementing multi-language support, and establishing coding standards across the team.",
+                "achievements": "Reduced page load times by 40%, implemented modular micro-frontend architecture, mentored 3 junior developers"
+            },
+            "role2": {
+                "period": "2022 - 2023",
+                "role": "Frontend Developer",
+                "company": "Tech Startup",
+                "description": "Developed modern web applications using React and Next.js. Focused on building responsive, accessible interfaces with complex state management and API integrations.",
+                "achievements": "Delivered 5 major features ahead of schedule, improved test coverage to 85%, built reusable component library"
+            },
+            "role3": {
+                "period": "2021 - 2022",
+                "role": "Junior Frontend Developer",
+                "company": "Digital Agency",
+                "description": "Started my professional journey building responsive websites and web applications. Learned modern frontend frameworks and best practices in collaborative development.",
+                "achievements": "Completed 10+ client projects, mastered React ecosystem, contributed to open-source projects"
+            }
+        }
+    },
+    "services": {
+        "title": "Services",
+        "subtitle": "What I can do for you",
+        "items": {
+            "frontend": {
+                "title": "Frontend Development",
+                "description": "Building modern, responsive web applications with React, Next.js, and TypeScript. Focus on clean architecture, performance optimization, and exceptional user experience."
+            },
+            "erp": {
+                "title": "ERP Interface Development",
+                "description": "Designing and building complex enterprise dashboard interfaces with data visualization, real-time updates, and intuitive workflow management for business operations."
+            },
+            "dashboard": {
+                "title": "Dashboard Systems",
+                "description": "Creating data-driven dashboard solutions with advanced charts, interactive tables, role-based views, and configurable widgets for comprehensive business analytics."
+            },
+            "performance": {
+                "title": "Performance Optimization",
+                "description": "Auditing and optimizing web application performance including code splitting, lazy loading, caching strategies, and achieving 90+ Lighthouse scores."
+            }
+        }
+    },
+    "contact": {
+        "title": "Get In Touch",
+        "subtitle": "Let's work together",
+        "description": "Have a project in mind or want to discuss an opportunity? I'd love to hear from you. Feel free to reach out through any of the channels below.",
+        "form": {
+            "name": "Your Name",
+            "email": "Your Email",
+            "message": "Your Message",
+            "send": "Send Message",
+            "sending": "Sending...",
+            "success": "Message sent successfully!",
+            "error": "Something went wrong. Please try again."
+        },
+        "info": {
+            "email": "Email",
+            "location": "Location",
+            "locationValue": "Egypt"
+        }
+    },
+    "footer": {
+        "rights": "All rights reserved.",
+        "builtWith": "Built with Next.js & TypeScript"
+    },
+    "theme": {
+        "light": "Light",
+        "dark": "Dark"
+    },
+    "language": {
+        "en": "English",
+        "ar": "العربية"
+    }
+}
